@@ -36,6 +36,7 @@
         <a href="#work">作品</a>
         <a href="#writing">写作</a>
         <a href="#about">关于</a>
+        <a href="#memory">记忆</a>
         <a href="#contact">联系</a>
         <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -157,6 +158,35 @@
           </ul>
           <p class="side-label side-label-spaced">现在在做什么</p>
           <p class="side-text">打磨几个小而美的个人工具，并持续更新这个网站。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 记忆的手帐：内容摘自《记忆的形状》2019 年初稿 -->
+    <section class="section" id="memory">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Memory</p>
+            <h2>记忆的形状</h2>
+          </div>
+          <p class="section-note">从 2019 年写下的初稿里，翻出几页还亮着的片段。</p>
+        </div>
+        <div class="journal reveal" id="journal">
+          <div class="journal-spine" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="journal-body">
+            <div class="journal-page" id="journalPage" aria-live="polite">
+              <p class="journal-index" id="journalIndex">01 / 06</p>
+              <h3 class="journal-title" id="journalTitle"></h3>
+              <p class="journal-text" id="journalText"></p>
+              <p class="journal-source">摘自《记忆的形状》· 2019</p>
+            </div>
+            <div class="journal-controls">
+              <button class="journal-btn" id="journalPrev" type="button" aria-label="上一页">← 上一页</button>
+              <div class="journal-dots" id="journalDots" role="tablist" aria-label="选择页码"></div>
+              <button class="journal-btn" id="journalNext" type="button" aria-label="下一页">下一页 →</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
