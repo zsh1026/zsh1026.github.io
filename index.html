@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>云中笑看 · 个人网站</title>
+  <meta name="description" content="云中笑看的个人网站：关于我、精选作品与写作。">
+  <meta property="og:title" content="云中笑看 · 个人网站">
+  <meta property="og:description" content="关于我、精选作品与写作。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('site-theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <!-- 导航：把「云中笑看」改成你的名字 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">云</span>
+        <span class="brand-name">云中笑看</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="#work">作品</a>
+        <a href="#writing">写作</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏：替换姓名、身份、简介与链接 -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow"><span class="status-dot"></span>开放合作与交流</p>
+        <h1>你好，我是<span class="accent">云中笑看</span>。<br>把复杂的东西，做得简单好用。</h1>
+        <p class="hero-lead">独立开发者与产品设计师，关注工具、效率与干净的界面。平时写点代码，也写点关于思考与生活的笔记。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">看看我的作品</a>
+          <a class="btn btn-ghost" href="#contact">联系我</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精选作品：复制或删除卡片即可增减项目 -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Selected work</p>
+            <h2>精选作品</h2>
+          </div>
+          <p class="section-note">一些做过并愿意拿出来分享的东西。</p>
+        </div>
+        <div class="card-grid">
+          <article class="project-card reveal">
+            <div class="card-visual visual-1" aria-hidden="true"><span>01</span></div>
+            <div class="card-body">
+              <p class="card-tags"><span>Web 应用</span><span>开源</span></p>
+              <h3>轻量笔记工具</h3>
+              <p>一个专注于写作本身的本地优先笔记应用，支持 Markdown、双向链接与离线同步。</p>
+              <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">查看项目 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="card-visual visual-2" aria-hidden="true"><span>02</span></div>
+            <div class="card-body">
+              <p class="card-tags"><span>设计系统</span></p>
+              <h3>Component Kit</h3>
+              <p>面向中小团队的组件库与配色规范，让产品从第一天起就有一致的视觉语言。</p>
+              <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">查看项目 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="card-visual visual-3" aria-hidden="true"><span>03</span></div>
+            <div class="card-body">
+              <p class="card-tags"><span>数据可视化</span><span>实验</span></p>
+              <h3>日常数据看板</h3>
+              <p>把阅读、运动和习惯记录汇聚成一张安静的年度视图，不制造焦虑，只看趋势。</p>
+              <a class="card-link" href="#" target="_blank" rel="noopener noreferrer">查看项目 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 写作：以后可以把链接指向具体的文章页或博客 -->
+    <section class="section section-alt" id="writing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker">Writing</p>
+            <h2>最近在写</h2>
+          </div>
+          <p class="section-note">关于技术、设计与日常生活的一些记录。</p>
+        </div>
+        <div class="post-list">
+          <a class="post-row reveal" href="#">
+            <time datetime="2026-11-18">2026.11.18</time>
+            <span class="post-title">为什么我把个人网站改回了纯静态</span>
+            <span class="post-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="post-row reveal" href="#">
+            <time datetime="2026-09-06">2026.09.06</time>
+            <span class="post-title">好工具应该让人忘记它的存在</span>
+            <span class="post-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="post-row reveal" href="#">
+            <time datetime="2026-07-22">2026.07.22</time>
+            <span class="post-title">从零做一个小产品：克制比功能更重要</span>
+            <span class="post-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于 -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="section-kicker">About</p>
+          <h2>关于我</h2>
+          <p>我是一名独立开发者，过去几年一直在做 Web 产品，从需求梳理、界面设计到前端实现都自己动手。喜欢克制的设计、可靠的工具和能长期维护的代码。</p>
+          <p>工作之外，我读书、跑步，也会把折腾过的东西写成笔记。如果你有有趣的想法，或者只是想聊聊，欢迎写信。</p>
+        </div>
+        <div class="about-side reveal">
+          <p class="side-label">常用的东西</p>
+          <ul class="skill-list">
+            <li>TypeScript / JavaScript</li>
+            <li>HTML &amp; CSS</li>
+            <li>React / Astro</li>
+            <li>产品与界面设计</li>
+            <li>Markdown &amp; 写作</li>
+          </ul>
+          <p class="side-label side-label-spaced">现在在做什么</p>
+          <p class="side-text">打磨几个小而美的个人工具，并持续更新这个网站。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系：把邮箱换成你自己的 -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-kicker">Contact</p>
+        <h2>聊聊吧</h2>
+        <p class="contact-lead">无论是合作、请教，还是单纯打个招呼，都欢迎发邮件给我。</p>
+        <div class="email-row">
+          <a class="email" id="emailLink" href="mailto:hello@example.com">hello@example.com</a>
+          <button class="copy-btn" id="copyEmail" type="button">复制邮箱</button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> 云中笑看 · 用简单的方式构建</p>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
